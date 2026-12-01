@@ -42,6 +42,22 @@ The objective is to identify unwanted or fraudulent messages and distinguish the
 
 **Best Performing Model:** Logistic Regression achieved the highest accuracy and better spam recall and F1-score among the two models.
 
+# Confusion Matrix Visualizations
+
+Confusion matrices help evaluate how accurately each model classifies messages into Spam and Ham categories.
+
+### 1. Multinomial Naive Bayes
+
+![Naive Bayes Confusion Matrix](results/naive_bayes_confusion_matrix.png)
+
+### 2. Logistic Regression
+
+![Logistic Regression Confusion Matrix](results/logistic_regression_confusion_matrix.png)
+
+### Model Comparison
+
+The Logistic Regression model performed better overall, achieving 96.42% accuracy and detecting more spam messages than Multinomial Naive Bayes.
+
 # Project Structure
 
 ```text
